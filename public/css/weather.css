@@ -1,0 +1,54 @@
+
+*.weather-form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.weather-form input {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+}
+
+.weather-form button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+.weather-form button:hover {
+    background-color: #2980b9;
+}
+
+.weather-card {
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.weather-card h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.weather-card .weather-temp {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#weatherIcon img {
+    width: 80px;
+    height: 80px;
